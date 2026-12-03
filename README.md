@@ -33,5 +33,15 @@ existe como referencia de la aplicación para el registro de la API.
 ## Archivos
 
 - `TVHome.apk` — build firmado con llave de depuración, solo para instalación local.
-- `inicio.png` — captura del inicio con el catálogo.
-- `detalle.png` — captura de la ficha de detalle.
+- `inicio.png` — captura del inicio con el catálogo de TMDB.
+- `detalle.png` — captura de la ficha de detalle con backdrop y sinopsis.
+- `creditos.png` — captura donde se ve la atribución a TMDB dentro de la app.
+
+## Atribución
+
+Este producto usa la API de TMDB pero no está respaldado ni certificado por TMDB.
+Los metadatos y las imágenes del catálogo son propiedad de TMDB y sus proveedores.
+
+Dentro de la app la atribución aparece en dos lugares: en la barra superior
+(`TMDB`) y en la pestaña **Biblioteca**, junto con el aviso de que la aplicación
+no aloja, reproduce ni distribuye contenido audiovisual.
